@@ -1,5 +1,5 @@
 {% set name = "mdahole2" %}
-{% set version = "0.5.0" %}
+{% set version = "0.6.0" %}
 
 # set minimal python version according to the package (override global python_min)
 # see https://github.com/MDAnalysis/mdahole2/blob/main/pyproject.toml
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 39150588b9bc07ebc176bac30d9c3b0bd25003e2e2eac24b622f2a10e5352a1f
+  sha256: 6d8ff3179e23845262152647f0c4ea733888805e29feec77fac5755db87f564c
 
 build:
-  number: 1
+  number: 0
 
 test:
   imports:
