@@ -1,10 +1,6 @@
 {% set name = "mdahole2" %}
 {% set version = "0.6.0" %}
 
-# set minimal python version according to the package (override global python_min)
-# see https://github.com/MDAnalysis/mdahole2/blob/main/pyproject.toml
-{% set python_min = "3.10" %}
-
 package:
   name: {{ name|lower }}
   version: {{ version }}
@@ -32,13 +28,13 @@ outputs:
     requirements:
       host:
         - python {{ python_min }}
-        - setuptools >=40.9.0
+        - setuptools >=77.0.0
         - wheel
         - pip
       run:
         - python >={{ python_min }}
-        - MDAnalysis >=2.0.0
-        - numpy >=1.22.3
+        - MDAnalysis >=2.8.0
+        - numpy
   - name: mdahole2
     build:
       noarch: python
