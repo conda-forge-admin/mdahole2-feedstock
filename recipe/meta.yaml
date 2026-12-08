@@ -16,7 +16,6 @@ test:
   imports:
     - mdahole2
   requires:
-    - python {{ python_min }}
     - pip
   commands:
     - pip check
