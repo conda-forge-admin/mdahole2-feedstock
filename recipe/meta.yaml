@@ -10,7 +10,7 @@ source:
   sha256: 6d8ff3179e23845262152647f0c4ea733888805e29feec77fac5755db87f564c
 
 build:
-  number: 0
+  number: 1
 
 test:
   imports:
