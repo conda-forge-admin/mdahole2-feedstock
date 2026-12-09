@@ -1,5 +1,5 @@
 {% set name = "mdahole2" %}
-{% set version = "0.6.0" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6d8ff3179e23845262152647f0c4ea733888805e29feec77fac5755db87f564c
+  sha256: 25b11d1036dfa5f22462c91b1ca5d72edb178c10b1a4048a64d3b1322ff2d48a
 
 build:
   number: 0
