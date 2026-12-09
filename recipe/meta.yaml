@@ -2,7 +2,7 @@
 {% set version = "0.7.0" %}
 
 package:
-  name: {{ name|lower }}
+  name: {{ name|lower }}-mdakit
   version: {{ version }}
 
 source:
@@ -11,14 +11,6 @@ source:
 
 build:
   number: 0
-
-test:
-  imports:
-    - mdahole2
-  requires:
-    - pip
-  commands:
-    - pip check
 
 outputs:
   - name: mdahole2-base
@@ -35,6 +27,14 @@ outputs:
         - python >={{ python_min }}
         - MDAnalysis >=2.8.0
         - numpy
+    test:
+      imports:
+        - mdahole2
+      requires:
+        - python {{ python_min }}
+        - pip
+      commands:
+        - pip check           
   - name: mdahole2
     build:
       noarch: python
@@ -45,6 +45,14 @@ outputs:
         - python >={{ python_min }}
         - hole2
         - {{ pin_subpackage('mdahole2-base', exact=True) }}
+    test:
+      imports:
+        - mdahole2
+      requires:
+        - python {{ python_min }}
+        - pip
+      commands:
+        - pip check        
 
 about:
   home: https://github.com/MDAnalysis/mdahole2
@@ -60,6 +68,7 @@ about:
   dev_url: https://github.com/MDAnalysis/mdahole2
 
 extra:
+  feedstock-name: mdahole2
   recipe-maintainers:
     - lilyminium
     - IAlibay
