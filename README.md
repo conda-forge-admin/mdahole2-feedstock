@@ -18,7 +18,6 @@ the HOLE suite of tools to analyze an ion channel pore or
 transporter pathway as a function of time or arbitrary
 order parameters.
 
-
 Current build status
 ====================
 
@@ -201,7 +200,4 @@ Feedstock Maintainers
 * [@IAlibay](https://github.com/IAlibay/)
 * [@lilyminium](https://github.com/lilyminium/)
 * [@orbeckst](https://github.com/orbeckst/)
-
-
-<!-- dummy commit to enable rerendering -->
 
