@@ -21,6 +21,7 @@ outputs:
       host:
         - python {{ python_min }}
         - setuptools >=77.0.0
+        - versioningit        
         - wheel
         - pip
       run:
